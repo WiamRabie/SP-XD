@@ -1,102 +1,182 @@
-<div align="center" width="50">
+<div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" href="https://github.com/sp-xd" alt="Hello Coders" width="60%"/> <br>
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" href="https://github.com/sp-xd" alt="Workspace"  width="40%"/><br> 
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="60%" alt="Coding GIF" />
 
-<details>
-<p><strong> <summary>  Busy coding & Vibing to :   </summary> </strong></p>
+<h1>Hi, I’m Wiame 👩‍💻✨</h1>
 
-[![Spotify](https://spotify-readme.sp-xd.vercel.app/api/spotify)](https://open.spotify.com/user/somnathpaul) <be>
+<p>
+<b>AI • Data Science • Generative AI • Digital Health</b>
+</p>
 
-</details>
-
-![Totals Hits](https://komarev.com/ghpvc/?username=SP-XD&style=flat&color=orange&label=PROFILE+VIEWS)
-![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FSP-XD&count_bg=%2379C83D&title_bg=%23555555&icon=mediafire.svg&icon_color=%23E7E7E7&title=HITS&edge_flat=false)
-[![telegram badge](https://img.shields.io/badge/SP-XD-grey?style=flat&logo=telegram)](https://t.me/spxd007) <br>
-</div>
-
-<hr></hr>
-
-![tools_I_use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20use-orange)
-![semicolon](https://img.shields.io/badge/-%3A-orange)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
-![Javascript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-![Json](https://img.shields.io/badge/json-5E5C5C?style=flat&logo=json&logoColor=white)
-![Html](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![Css](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=flat&logo=GNU%20Bash&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
-![GNU/Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Vscode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white)
-![Sublime Text](https://img.shields.io/badge/sublime_text-%23575757.svg?&style=flat&logo=sublime-text&logoColor=important)
-![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=flat&logo=neovim&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-ffca28?style=flat&logo=firebase&logoColor=black)
-![Sqlite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat&logo=Adobe%20Photoshop&logoColor=black)
-![Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF?style=flat&logo=Adobe%20Lightroom&logoColor=white)
-![Gimp](https://img.shields.io/badge/gimp-5C5543?style=flat&logo=gimp&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=flat&logo=heroku&logoColor=white)
-![Chakra-UI](https://img.shields.io/badge/Chakra--UI-319795?style=flat&logo=chakra-ui&logoColor=white)
-
-```dart
-// tools_I_use organized
-
-class About extends Me { 
-  const myTools = {  
-    "ProgramingLanguages" : { "Dart", "Go", "Python", "Javascript", "Java", "c++" },
-    "OtherLanguages" : { "HTML", "CSS", "Bash", "Json", "Markdown" },
-    "Database" : { "Firebase", "Sqlite", "PostgreSql" },
-    "Editors" : { "Vscode", "Xcode", "Sublime", "Neovim" },
-    "Platforms" : { "Mac", "GNU/Linux", "Windows" },
-    "OtherTools" : { "Git", "Figma", "Photoshop", "Gimp", "Lightroom" }
-  };
-}
-```
-
--  <img alt="GIF" src="https://github.com/SP-XD/SP-XD/blob/main/images/Developer.gif" width="25" /> &nbsp; I’m currently learning **Frappe**. <img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" alt="Penguin" width="15%" /><br>
-- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hyperkitty.gif?raw=true" width="20" />&nbsp;&nbsp;&nbsp; I like exploring **GNU/Linux**. <br>
-- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="25" />&nbsp;&nbsp; Ask me about **Pc building, Movies, or anything**. <br>
-- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/letterbox.gif?raw=true" width="25" /> &nbsp; Find me on Telegram: **[丂𝙋⚡乂𝘿](https://t.me/spxd007)**<br>
-- &nbsp;&nbsp;<img src="https://github.com/SP-XD/SP-XD/blob/main/images/lightning.gif?raw=true" width="12" />&nbsp;&nbsp;&nbsp;&nbsp;Fun fact: Banging your head against a wall for one hour burns **150 calories**.<br>
-
-<div align="center" >
-<a  href="https://github.com/SP-XD">
-
-<img src="https://raw.githubusercontent.com/SP-XD/profile-summary-cards/master/profile-summary-card-output/nord_dark/3-stats.svg" width="32.5%">
-<img src="https://raw.githubusercontent.com/SP-XD/profile-summary-cards/master/profile-summary-card-output/nord_dark/1-repos-per-language.svg" width="32.5%">
-<img src="https://raw.githubusercontent.com/SP-XD/profile-summary-cards/master/profile-summary-card-output/nord_dark/2-most-commit-language.svg" width="32.5%">
-
+<p>
+<a href="https://www.linkedin.com/in/wiam-rabie-64aaa5340/">
+  <img src="https://img.shields.io/badge/LinkedIn-pink?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
-<details>
-  <summary>More stats</summary>
-  
-<img align="center" src="https://raw.githubusercontent.com/SP-XD/profile-summary-cards/master/profile-summary-card-output/nord_dark/0-profile-details.svg" >
-
-</details>
-  
-<hr></hr>
-
-**Code Cycle**<br>
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="10%" alt="Broken system!"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="10%" alt="It's working!"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="10%" alt="It's working but you don't know how!"/><br>
-
-
-<!--img src="https://github.com/SP-XD/SP-XD/blob/main/images/this_page_is.gif?raw=true"  width="40%"/-->
+<a href="mailto:rabiewiame@gmail.com">
+  <img src="https://img.shields.io/badge/Email-beige?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://github.com/WiamRabie">
+  <img src="https://img.shields.io/badge/GitHub-rose?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="#">
+  <img src="https://img.shields.io/badge/Portfolio-soon-lavender?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio soon"/>
+</a>
+</p>
 
 </div>
 
+---
+
+## 🌸 About Me
+
+- 🎓 Élève ingénieure en **Génie Digital & Intelligence Artificielle**
+- 🤖 Passionnée par les **LLMs, agents IA (RAG) & automatisation intelligente**
+- 📊 Forte orientation **Data Science** (nettoyage, analyse, prédiction, BI)
+- 🩺 Intérêt appliqué pour la **santé digitale & les données médicales**
+- 🚀 Profil sérieux, curieux et orienté **projets concrets & production**
+
+---
+
+## 💖 Tech Stack (pastel & clean)
+
+### 🧠 AI & Machine Learning
+![Python](https://img.shields.io/badge/Python-pink?style=flat&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-lavender?style=flat)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-rose?style=flat)
+![CNN](https://img.shields.io/badge/CNN-beige?style=flat)
+![RNN](https://img.shields.io/badge/RNN-pink?style=flat)
+![LSTM](https://img.shields.io/badge/LSTM-lavender?style=flat)
+![Anomaly Detection](https://img.shields.io/badge/Anomaly%20Detection-rose?style=flat)
+
+### 🤖 Generative AI & Agents
+![LLMs](https://img.shields.io/badge/LLMs-pink?style=flat)
+![RAG](https://img.shields.io/badge/RAG-lavender?style=flat)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-rose?style=flat)
+![Embeddings](https://img.shields.io/badge/Embeddings-beige?style=flat)
+![Vector Search](https://img.shields.io/badge/Vector%20Search-pink?style=flat)
+
+### 📊 Data Science & Analytics
+![Pandas](https://img.shields.io/badge/Pandas-lavender?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-rose?style=flat&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-beige?style=flat)
+![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning-pink?style=flat)
+![BI](https://img.shields.io/badge/BI-lavender?style=flat)
+
+### 🩺 Digital Health
+![Medical Data](https://img.shields.io/badge/Medical%20Data-rose?style=flat)
+![Medical Imaging](https://img.shields.io/badge/Medical%20Imaging-beige?style=flat)
+![Clinical Context](https://img.shields.io/badge/Clinical%20Context-pink?style=flat)
+
+### 🌐 Backend & Tools
+![FastAPI](https://img.shields.io/badge/FastAPI-lavender?style=flat)
+![REST API](https://img.shields.io/badge/REST%20API-rose?style=flat)
+![SQL](https://img.shields.io/badge/SQL-beige?style=flat)
+![Git](https://img.shields.io/badge/Git-pink?style=flat&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-lavender?style=flat&logo=docker&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-rose?style=flat&logo=jupyter&logoColor=white)
+
+---
+
+## ✨ Featured Projects (cards)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 Bank Fraud Detection</h3>
+      <p>Détection d’anomalies sur transactions + approche data-driven.</p>
+      <p><b>Tech:</b> Python • Pandas • scikit-learn</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Medical Imaging Analysis</h3>
+      <p>IRM & radiographies : traitement d’images + classification Deep Learning.</p>
+      <p><b>Tech:</b> CNN • Python • OpenCV (bases)</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💬 WhatsApp Intelligent Agent (MVP)</h3>
+      <p>Automatisation de commandes, validation intelligente et intégration ERP.</p>
+      <p><b>Tech:</b> FastAPI • SQL Server • LLM • RAG</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Agent RAG (Internship)</h3>
+      <p>Pipeline recherche + génération, embeddings & interface d’interaction.</p>
+      <p><b>Tech:</b> Python • RAG • Vector Search • API LLM</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<details>
+<summary>💼 Experience</summary>
+<br>
+
+**Stagiaire – AI Agent RAG (Python & Interface Web)** — *SITA*  
+Casablanca | **Juin 2025 – Août 2025**  
+- Conception d’un agent IA basé sur l’approche **RAG**
+- Intégration de modèles de langage via **API**
+- Mise en place d’**embeddings** & recherche vectorielle
+- Pipeline **recherche + génération** d’informations
+- Développement d’une interface d’interaction
+- Automatisation de tâches métier
+
+**Stagiaire – Conception d’Interface Web** — *GD Scan*  
+Casablanca | **Juillet 2024**  
+- Développement d’une application web
+- Structuration & gestion de données utilisateurs
+- Accès sécurisé aux données
+- Contribution à la logique de gestion de données
+
+</details>
+
+<details>
+<summary>📊 GitHub Stats</summary>
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=WiamRabie&show_icons=true&theme=rose_pine" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WiamRabie&layout=compact&theme=rose_pine" width="48%" />
+
+</details>
+
+<details>
+<summary>🌷 More about me</summary>
+<br>
+
+- 🧩 J’aime transformer des besoins réels en solutions IA claires
+- 🧠 Intérêt pour les **agents autonomes** & l’industrialisation (outils, pipelines)
+- 🎯 Objectif : construire des produits IA **utiles, crédibles et responsables**
+- 🤝 Soft skills : rigueur, curiosité, esprit d’équipe, autonomie
+
+</details>
+
+<details>
+<summary>🌍 Languages</summary>
+<br>
+
+- 🇲🇦 Arabe : Langue maternelle  
+- 🇫🇷 Français : B2  
+- 🇬🇧 Anglais : B2  
+- 🇩🇪 Allemand : A1  
+
+</details>
+
+<details>
+<summary>📬 Contact</summary>
+<br>
+
+- 📧 Email : <a href="mailto:rabiewiame@gmail.com">rabiewiame@gmail.com</a>  
+- 💼 LinkedIn : https://www.linkedin.com/in/wiam-rabie-64aaa5340/  
+- 🧷 GitHub : https://github.com/WiamRabie  
+
+</details>
+
+---
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/26AHONQ79FdWZhAI0/giphy.gif" width="22%" alt="Cute minimal gif" />
+
+✨ <i>Built with ✨, ☕ & curiosity</i> ✨
+
+</div>
